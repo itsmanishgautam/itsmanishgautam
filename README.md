@@ -197,7 +197,7 @@ My interests and ongoing work include:
 
 ---
 
-### 📈 GitHub Stats
+<!-- ### 📈 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=itsmanishgautam&show_icons=true&theme=tokyonight&hide_border=true" alt="Manish's GitHub Stats"/>
@@ -205,7 +205,7 @@ My interests and ongoing work include:
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsmanishgautam&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
+</p> -->
 
 ---
 
