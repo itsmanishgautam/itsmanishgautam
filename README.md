@@ -1,23 +1,17 @@
 <h1 align="center">Hi 👋, I'm Manish Gautam</h1>
 
 <h3 align="center">
-
 MS in Computer & Information Sciences @ Texas Tech University<br/>
-
 Data Pipelining • Data Analysis • Data Visualization • Machine Learning • AI
-
 </h3>
 
-<p> My Website
-
-<a href="https://manishgtm.com.np" target="_blank"> manishgtm.com.np
-
-</a></p>
+<p>
+My Website:
+<a href="https://manishgtm.com.np" target="_blank">manishgtm.com.np</a>
+</p>
 
 <p align="center">
-
-  <img src="https://komarev.com/ghpvc/?username=itsmanishgautam&label=Profile%20views&color=0e75b6&style=flat" />
-
+<img src="https://komarev.com/ghpvc/?username=itsmanishgautam&label=Profile%20views&color=0e75b6&style=flat" />
 </p>
 
 ---
@@ -25,20 +19,16 @@ Data Pipelining • Data Analysis • Data Visualization • Machine Learning �
 ### 👨‍🎓 About Me
 
 * 🎓 MS student at **Texas Tech University (Lubbock, TX)**
-
-* 🤖 Working on perfecting **Data, Data Analysis, Data Pipeline, Pattern Recognition**
-
+* 🤖 Working on **Data, Data Analysis, Data Pipelines, and Pattern Recognition**
 * 🧠 Currently learning and building projects in **Machine Learning, Artificial Intelligence, Neural Networks, and Data Analysis**
-
 * 👨‍💻 GitHub: **github.com/itsmanishgautam**
-
 * 📫 Email: **[itsmanishgautam@gmail.com](mailto:itsmanishgautam@gmail.com)**
 
 ---
 
 ### 🏆 Achievements
 
-* 🎓 Pursuing **Master of Science in Computer Science** at **Texas Tech University**
+* 🎓 Pursuing **Master of Science in Computer & Information Sciences** at **Texas Tech University**
 * 📊 **Current GPA: 3.833 / 4.0**
 * 🏅 **Academic Standing: Good Standing**
 * 📚 **28 of 31 graduate credit hours completed**
@@ -59,9 +49,13 @@ I am continuously learning, experimenting, and building projects across **Machin
 #### 🔨 Currently Working On
 
 * 🤖 **Resume ML Analyzer** — Building a machine-learning-based application to analyze resumes and extract useful information for improving resume quality and job relevance.
-* 📊 **Kaggle Projects** — Working on Kaggle datasets and competitions to practice real-world **data cleaning, exploratory data analysis, visualization, feature engineering, and machine learning**.
+
+* 📊 **Kaggle Projects** — Working with Kaggle datasets and competitions to practice real-world **data cleaning, exploratory data analysis, visualization, feature engineering, and machine learning**.
+
 * 🧠 **Machine Learning & AI Projects** — Continuously experimenting with different ML models, datasets, algorithms, and AI concepts.
-* 📚 **Learning Neural Networks & Deep Learning** — Applying concepts from my graduate coursework to practical projects.
+
+* 📚 **Neural Networks & Deep Learning** — Learning and applying concepts from graduate coursework to practical projects.
+
 * 🔬 **Data Analysis Projects** — Exploring real-world datasets to improve analytical and visualization skills.
 
 ---
@@ -122,15 +116,10 @@ Some of the work included:
 ### 🧠 Focus
 
 * Data mining, cleaning, extracting, pattern recognition, normalization, export
-
 * Machine Learning & model evaluation
-
-* Data preprocessing, Visualization & feature engineering
-
+* Data preprocessing, visualization & feature engineering
 * Neural Networks & Deep Learning
-
 * Python · Pandas · NumPy · Scikit-learn · TensorFlow · Matplotlib
-
 * Django · SQL · Git/GitHub · JavaScript · HTML · CSS
 
 ---
@@ -201,21 +190,9 @@ My interests and ongoing work include:
 ### 🌐 Connect
 
 <p align="left">
-
   <a href="https://linkedin.com/in/itsmanishgautam" target="_blank">
-
-```
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="28"/>
-```
-
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="28"/>
   </a>
-
-  <!-- <a href="https://fb.com/fbmanishgautam" target="_blank">
-
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" height="28"/>
-
-  </a> -->
-
 </p>
 
 ---
@@ -223,15 +200,11 @@ My interests and ongoing work include:
 ### 📈 GitHub Stats
 
 <p align="center">
-
   <img src="https://github-readme-stats.vercel.app/api?username=itsmanishgautam&show_icons=true&theme=tokyonight&hide_border=true" alt="Manish's GitHub Stats"/>
-
 </p>
 
 <p align="center">
-
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsmanishgautam&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-
 </p>
 
 ---
@@ -253,9 +226,5 @@ I am actively building projects, learning new technologies, and looking for oppo
 ---
 
 <p align="center">
-
 <i>Learning • Building • Analyzing • Experimenting • Improving 🚀</i>
-
 </p>
-
----
