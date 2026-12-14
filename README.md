@@ -1,10 +1,10 @@
 # Hi, I'm Manish Gautam 👋
 
-**MS Computer Science @ Texas Tech University (GPA 3.83)** · Full-stack & AI/ML engineer · Lubbock, TX
+**MS Computer Science @ Texas Tech University (GPA 3.83, graduating May 2027)** · AI/ML & Python Backend Engineer · Lubbock, TX
 
 I build backends and data-driven applications with **Python, FastAPI, Django, and SQL**, and apply **machine learning and NLP** to real-world data.
 
-🎯 **Seeking Summer 2027 internships** in software, backend, and AI/ML engineering. Open to relocation anywhere in the US or remote.
+🎯 **Seeking 2027 new-grad roles** in AI/ML engineering and Python backend development. Open to relocation anywhere in the US or remote.
 
 [🌐 Portfolio](https://www.manishgtm.com.np) · [💼 LinkedIn](https://www.linkedin.com/in/itsmanishgautam/) · [📫 itsmanishgautam@gmail.com](mailto:itsmanishgautam@gmail.com)
 
@@ -34,6 +34,6 @@ I build backends and data-driven applications with **Python, FastAPI, Django, an
 
 ## 🔨 Currently
 
-- Taking Machine Learning, Neural Networks, and Software Modeling & Architecture
-- Building a resume analyzer with machine learning
+- Completed graduate coursework in Machine Learning, Neural Networks, and Software Modeling & Architecture
+- Building **FairScreen**, an ML resume screener that audits its own decisions for bias (classical ML + LLM agents + fairness evaluation)
 - Practicing data cleaning, EDA, and modeling on Kaggle datasets
